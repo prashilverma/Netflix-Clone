@@ -1,0 +1,364 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Montserrat", sans-serif;
+}
+
+body {
+    background-color: black;
+}
+
+.main {
+    background-image: url(./assets/hero_img.jpg);
+    height: 80vh;
+    position: relative;
+}
+
+.heroBox {
+    height: 80vh;
+    width: 100%;
+    opacity: 0.7;
+    position: absolute;
+    top: 0;
+    background-color: black;
+}
+
+nav {
+    max-width: 80vw;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 62px;
+}
+
+nav img {
+    color: red;
+    width: 114px;
+    position: relative;
+    z-index: 10;
+}
+
+nav button {
+    position: relative;
+    z-index: 10;
+}
+
+.hero {
+    height: calc(100% - 62px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    position: relative;
+    gap: 23px;
+    padding: 0 30px;
+}
+
+.first {
+    font-weight: bolder;
+    font-size: 48px;
+    text-align: center;
+}
+
+.second {
+    font-weight: bolder;
+    font-size: 48px;
+    text-align: center;
+}
+
+.third {
+    font-weight: 500;
+    font-size: 20px;
+    text-align: center;
+}
+
+.fourth {
+    font-weight: 400;
+    font-size: 16px;
+    text-align: center;
+}
+
+.seperate {
+    background-color: rgb(172, 19, 19);
+    height: 6px;
+    border-radius: 50%/100%;
+}
+
+.btn {
+    padding: 3px 8px;
+    margin-left: 8px;
+    font-weight: 600;
+    background-color: transparent;
+    border: 1px solid rgb(136, 133, 133);
+    color: white;
+    height: 2rem;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.red-btn-u {
+    background-color: red;
+    color: white;
+    height: 2rem;
+    border: none;
+}
+
+.red-btn-u:hover {
+    opacity: 0.8;
+    transition-duration: 0.5s;
+}
+
+.red-btn-d {
+    background-color: red;
+    color: white;
+    padding: 3px 24px;
+    font-size: 20px;
+    height: 4rem;
+    border: none;
+}
+
+@media (max-width: 600px) {
+  .lowerBtn {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.5rem;
+  }
+  .red-btn-d {
+    margin: 0;
+  }
+}
+
+.main input {
+    padding: 3px 24px;
+    font-size: 20px;
+    border-radius: 4px;
+    background-color: transparent;
+    border: 1px solid rgb(136, 133, 133);
+    color: white;
+}
+
+.red-btn-d:hover {
+    opacity: 0.8;
+    transition-duration: 0.5s;
+}
+
+input {
+    height: 3.5rem;
+}
+
+.lowerBtn {
+    display: flex;
+    align-items: center;
+}
+
+.firstSec {
+    color: white;
+}
+
+.color {
+    background: radial-gradient(50% 500% at 50% -420%, rgba(64, 97, 231, 0.4) 80%, rgba(0, 0, 0, 0.1) 100%), black;
+    height: 100px;
+    width: 100%;
+}
+
+
+.cardPic {
+    padding: 2.5rem 10rem;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.firstSec h2 {
+    padding-left: 10rem;
+}
+
+
+.cardPic span img{
+    margin-left: 1rem;
+    border-radius: 0.5rem;
+    height: 15rem;
+    width: 10rem;
+    cursor: pointer;
+}
+
+.trendBtn {
+    height: 7.5rem;
+    width: 1.5rem;
+    border-radius: 0.5rem;
+    text-align: center;
+    margin-left: 1rem;
+    background-color: rgb(24, 24, 24);
+    color: white;
+    border: none;
+    transform: translateY(-50%);
+    z-index: 10;
+    cursor: pointer;
+    position: absolute;
+    right: 0;
+    top: 50%;
+}
+
+.trendBtn:hover {
+    background-color: rgb(65, 65, 65);
+}
+
+.trending-container {
+  position: relative;
+}
+
+.cardPic {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  padding-right: 4rem;
+}
+
+.cardPic span {
+  flex: 0 0 auto;
+  width: 150px;
+  height: 225px;
+  scroll-snap-align: start;
+}
+
+.secondSec {
+    color: white;
+    padding: 2.5rem 10rem;
+}
+
+.shop-section {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+    background-color: black;
+}
+
+.box {
+    height: 300px;
+    border-radius: 12px;
+    background-color: #0a0a23;
+    padding: 20px 0px 15px;
+    margin-top: 15px;
+    position: relative;
+}
+
+.box-img {
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    height: 100px;
+    width: 100px;
+    background-size: cover;
+}
+
+@media (max-width: 992px) {
+    .shop-section {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .shop-section {
+        grid-template-columns: 1fr;
+    }
+}
+
+.box-content {
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+
+.box-content p {
+    opacity: 0.7;
+}
+
+.thirdSec {
+    padding: 2.5rem 10rem;
+}
+
+.thirdSec h2 {
+    color: white;
+    margin-bottom: 1rem;
+}
+
+.que {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 0.5rem;
+    width: 95%;
+    height: 2.4rem;
+    padding: 1.5rem 1.5rem;
+    background-color: rgb(45, 45, 45);
+    color: white;
+    font-size: 25px;
+    font-weight: 400;
+    cursor: pointer;
+
+}
+
+.que:hover{
+    background-color: rgb(65, 65, 65);
+}
+
+.fourthSec {
+    text-align: center;
+    font-size: 16px;
+    font-weight: 600;
+    color: white;
+}
+
+.lowerLog {
+    display: flex;
+    justify-content: center;
+    margin-top: 1rem;
+}
+
+.email {
+    width: 37.5rem;
+    padding: 3px 24px;
+    font-size: 20px;
+    border-radius: 4px;
+    background-color: transparent;
+    border: 1px solid rgb(136, 133, 133);
+    color: white;
+}
+
+@media (max-width: 600px) {
+  .lowerLog {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.5rem;
+  }
+  .red-btn-d {
+    margin: 0;
+  }
+}
+
+.fifthSec {
+    color: grey;
+    padding: 2.5rem 10rem;
+}
+
+.directory {
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.directory ul a{
+    display: block;
+    text-decoration: underline;
+    line-height: 2rem;
+    cursor: pointer;
+}
+
+.anc {
+    color: grey;
+}
